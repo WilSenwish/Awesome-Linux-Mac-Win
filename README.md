@@ -167,6 +167,7 @@
 | **Mounty** | 以读写模式重新挂载 NTFS 卷 | [官网](http://enjoygineering.com/mounty/) | mac |
 | **OmniDiskSweeper** | 按大小扫描文件快速定位空间占用 | [官网](https://www.omnigroup.com/more) | mac |
 | **OnyX** | 系统维护、清理与隐藏设置配置 | [官网](https://www.titanium-software.fr/en/onyx.html) | mac |
+| **Papack** | 免费开源（GPL-3.0）：应用+数据迁移外置盘、一键清理、微信/QQ 专清，14 语言 | [GitHub](https://github.com/SSStingg/Papack) / [官网](https://papack.31tu.com) | mac |
 | **Paragon NTFS** | NTFS 读写驱动（免费版有限制） | [官网](https://www.paragon-software.com/home/ntfs-mac/) | mac |
 | **Pearcleaner** | 免费开源的 mac 应用清理器 | [GitHub](https://github.com/alienator88/Pearcleaner) / [官网](https://itsalin.com/appInfo/?id=pearcleaner) | mac |
 | **PureMac** | 无遥测的开源 macOS 清理工具 | [GitHub](https://github.com/momenbasel/PureMac) | mac |
