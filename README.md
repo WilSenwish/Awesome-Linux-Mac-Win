@@ -231,6 +231,7 @@
 | **Marta** | Swift 编写的 macOS 文件管理器 | [官网](https://marta.sh) | mac |
 | **Modal File Manager** | Vim 风格热键的双窗格文件管理器 | [GitHub](https://github.com/raguay/ModalFileManager/) | mac |
 | **Rapidmg** | 一键从 DMG 提取应用到 Applications | [App Store](https://apps.apple.com/app/rapidmg/id6451349778) | mac |
+| **SWizardNeo** | 免费开源（GPL-3.0）：Mac 上 Switch 传文件/装游戏（MTP/DBIbackend/FTP/Hekate USB），14 语言 | [GitHub](https://github.com/SSStingg/SWizardNeo) / [官网](https://swizardneo.31tu.com) | mac |
 
 <a id="1-2-4-windows-专属"></a>
 #### 1.2.4 Windows 专属
